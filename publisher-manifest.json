@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "81104a00623f4267a4df8709",
+  "owner": "kayuvao",
+  "repo": "page-e76fd4554f0af663c1e93507",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e76fd4554f0af663c1e93507",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "693ab8206f9a8ae5d82e8991021c9cd08098736706c13e6642963db5d7067d67",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯提供稳定VPN网络加速服务，支持机场订阅和客户端下载，助您畅游网络。",
+          "AI_DESCRIPTION": "青云梯提供稳定VPN网络加速服务，支持机场订阅和客户端下载，助您畅游网络。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --ivory: #F8F5F0;\n            --forest-green: #228B22;\n            --dark: #1A3A2F;\n        }\n        body {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background: var(--ivory);\n            color: #333;\n            line-height: 1.6;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 20px;\n        }\n        header {\n            background: white;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n            position: sticky;\n            top: 0;\n            z-index: 100;\n        }\n        nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1rem 0;\n        }\n        .logo {\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: var(--forest-green);\n        }\n        .nav-links {\n            display: flex;\n            gap: 2rem;\n        }\n        .nav-links a {\n            color: #333;\n            text-decoration: none;\n            font-weight: 500;\n        }\n        .hero {\n            background: linear-gradient(to right, var(--ivory), #E8F5E9);\n            padding: 100px 0;\n            text-align: center;\n            position: relative;\n        }\n        .hero h1 {\n            font-size: 3rem;\n            color: var(--forest-green);\n            margin-bottom: 1rem;\n        }\n        .hero p {\n            font-size: 1.2rem;\n            max-width: 600px;\n            margin: 0 auto 2rem;\n        }\n        .btn {\n            background: var(--forest-green);\n            color: white;\n            padding: 12px 30px;\n            border-radius: 30px;\n            text-decoration: none;\n            font-weight: bold;\n            transition: background 0.3s;\n        }\n        .btn:hover {\n            background: #1E7A1E;\n        }\n        section {\n            padding: 80px 0;\n        }\n        h2 {\n            font-size: 2.2rem;\n            color: var(--forest-green);\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n        h3 {\n            color: var(--dark);\n            margin-bottom: 1rem;\n        }\n        .intro {\n            text-align: center;\n            max-width: 800px;\n            margin: 0 auto;\n        }\n        .intro p {\n            font-size: 1.1rem;\n        }\n        .config-steps {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            gap: 2rem;\n        }\n        .step {\n            background: white;\n            padding: 2rem;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.05);\n            border-left: 5px solid var(--forest-green);\n        }\n        .step h3 {\n            color: var(--forest-green);\n            margin-top: 0;\n        }\n        .faq {\n            max-width: 800px;\n            margin: 0 auto;\n        }\n        details {\n            background: white;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n            overflow: hidden;\n            box-shadow: 0 2px 8px rgba(0,0,0,0.05);\n        }\n        summary {\n            padding: 1.2rem;\n            font-weight: bold;\n            cursor: pointer;\n            list-style: none;\n            position: relative;\n        }\n        summary::marker {\n            display: none;\n        }\n        details[open] summary {\n            background: #E8F5E9;\n        }\n        details[open] p {\n            display: block;\n        }\n        footer {\n            background: #1A3A2F;\n            color: white;\n            text-align: center;\n            padding: 2rem 0;\n        }\n        .footer-content {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 20px;\n        }\n        @media (max-width: 768px) {\n            .hero h1 {\n                font-size: 2.4rem;\n            }\n            .nav-links {\n                display: none;\n            }\n        }\n    </style>\n\n\n    <header>\n        <div class=\"container\">\n            <nav>\n                <div class=\"logo\">青云梯</div>\n                <div class=\"nav-links\">\n                    <a href=\"#intro\">首页</a>\n                    <a href=\"#config\">配置流程</a>\n                    <a href=\"#faq\">FAQ</a>\n                    <a href=\"#download\">下载</a>\n                </div>\n            </nav>\n        </div>\n    </header>\n    <main>\n        <section class=\"hero\">\n            <div class=\"container\">\n                <h1>青云梯</h1>\n                <p>稳定、安全的VPN网络加速器<br>助您畅游全球网络</p>\n                <a href=\"#download\" class=\"btn\">立即下载客户端</a>\n            </div>\n        </section>\n        <section id=\"intro\">\n            <div class=\"container\">\n                <div class=\"intro\">\n                    <h2>品牌简介</h2>\n                    <p>青云梯致力于提供优质的VPN加速服务，助力用户突破地理限制，获得稳定快速的网络体验。</p>\n                    <p>无论您是日常上网还是需要科学上网，青云梯都能满足您的需求。</p>\n                </div>\n            </div>\n        </section>\n        <section id=\"config\">\n            <div class=\"container\">\n                <h2>配置流程</h2>\n                <div class=\"config-steps\">\n                    <div class=\"step\">\n                        <h3>步骤1：注册账号</h3>\n                        <p>访问官网注册一个账户，完成基本信息填写。</p>\n                    </div>\n                    <div class=\"step\">\n                        <h3>步骤2：选择套餐</h3>\n                        <p>选择适合您的订阅套餐，享受专属加速服务。</p>\n                    </div>\n                    <div class=\"step\">\n                        <h3>步骤3：获取配置</h3>\n                        <p>订阅成功后，系统将为您提供唯一的配置链接。</p>\n                    </div>\n                    <div class=\"step\">\n                        <h3>步骤4：下载客户端</h3>\n                        <p>前往下载页面下载适用于您设备的客户端。</p>\n                    </div>\n                    <div class=\"step\">\n                        <h3>步骤5：连接服务器</h3>\n                        <p>导入配置信息，点击连接，即可开启加速之旅。</p>\n                    </div>\n                </div>\n            </div>\n        </section>\n        <section>\n            <div class=\"container\">\n                <h2>机场订阅</h2>\n                {{PLANS_HTML}}\n            </div>\n        </section>\n        <section>\n            <div class=\"container\">\n                <h2>合作伙伴</h2>\n                {{CLIENTS_HTML}}\n            </div>\n        </section>\n        <section id=\"faq\" class=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>1. 什么是青云梯？</summary>\n                <p>青云梯是一个专注于VPN网络加速的品牌，提供稳定、安全的加速器解决方案，帮助用户实现无障碍网络访问。</p>\n            </details>\n            <details>\n                <summary>2. 如何注册青云梯账号？</summary>\n                <p>在官网首页点击注册按钮，填写邮箱和密码完成注册，即可开始使用。</p>\n            </details>\n            <details>\n                <summary>3. 青云梯支持哪些平台？</summary>\n                <p>青云梯支持Windows、macOS、Android、iOS等多种主流操作系统和设备。</p>\n            </details>\n            <details>\n                <summary>4. 订阅后如何配置使用？</summary>\n                <p>订阅成功后，您将收到配置信息，按照客户端的导入指南进行操作，即可连接加速节点。</p>\n            </details>\n            <details>\n                <summary>5. 青云梯提供售后服务吗？</summary>\n                <p>是的，我们提供在线客服支持和配置指导服务，如有任何疑问随时联系我们。</p>\n            </details>\n        </section>\n        <section id=\"download\">\n            <div class=\"container\">\n                <h2>客户端下载</h2>\n                <p>选择适合您的设备，下载最新版客户端开始使用。</p>\n            </div>\n        </section>\n    </main>\n    <footer>\n        <div class=\"footer-content\">\n            <p>© 2024 青云梯 版权所有 | 仅供参考</p>\n            <p>本页面为演示内容</p>\n        </div>\n    </footer>\n\n",
+          "hash": "6a51ba42fda99c792262b28d91e8b790b0413c7c9e5e375b6111870af702080c",
+          "seo": {
+            "title": "青云梯 - 稳定VPN加速器 | 机场订阅与客户端下载",
+            "keywords": "青云梯, VPN, 加速器, 机场, 客户端下载, VPN梯子",
+            "description": "青云梯提供稳定VPN网络加速服务，支持机场订阅和客户端下载，助您畅游网络。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hj8894.cn",
+    "host": "zh.hj8894.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "hj8894.cn",
+      "url": "https://hj8894.cn/",
+      "label": "GuGuEx",
+      "apex": "hj8894.cn",
+      "kind": null,
+      "identity": "wsjegvw/page-02ce48f813fce8273c681e4a"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "42e2c9fd6175ac1606b64482f42421442baa5973419df1a494c4cdd50c6ecf83",
+    "sitemap.xml": "bdb2a9cdab91ae28ce15df670e5dbe48aea75aec10bd83e1e537e4fe11411dea",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "871806d063a0aaa6337a0e305c75ea886fad4d7bf068f1ab9073fc887c8cf746",
+    "robots.txt": "888a0d522ab7f0f84ac2115eb71fe90c8c2086094562abf6a5fc4cce62f64c8c",
+    "8918f4f06f9804d8a7185d7fa6d9bd2a.txt": "d8f4eaf00c6581b30c337eedce3e46415a8d53c914412eb23184439288fa8cfd"
+  },
+  "revision": "6afccb25b9ff93002dd1d7092b94f75bc8561dad6b18151194e950c686afcb0c"
+}
